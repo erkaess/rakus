@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#003629"><title>Rakus — Kalkulator HPP</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="mobile"><a class="brand" href="#summary">rakus<span>.</span></a><button id="menu" aria-label="Buka navigasi" aria-expanded="false">☰</button></header>
+<aside id="sidebar"><a class="brand" href="#summary">rakus<span>.</span><small>FOOD BUSINESS TOOLS</small></a>
+<nav aria-label="Menu utama">
+<a href="#summary" data-route="summary">▤ <span>Ringkasan Produk</span></a>
+<a href="#calculator" data-route="calculator">▦ <span>Kalkulator HPP</span></a>
+<a href="#materials" data-route="materials">▧ <span>Bahan Baku & Supplier</span></a>
+<a href="#simulation" data-route="simulation">↗ <span>Simulasi Profit</span></a>
+</nav><div class="side-bottom"><div class="storage-label"><span class="dot"></span> <span id="storage-status">Penyimpanan lokal</span></div><button id="export" class="side-action">Ekspor backup</button><button id="import" class="side-action">Impor backup</button><input type="file" id="file" accept=".json,application/json" hidden></div></aside>
+<main><div class="topline">Workspace / <span id="breadcrumb">Ringkasan Produk</span></div><div id="warning" role="status" hidden></div><div id="app"></div><footer>Rakus · Kalkulator biaya dan harga jual</footer></main>
+<div id="toast" role="status" hidden></div>
+<script type="module" src="src/app.js"></script>
+</body></html>
